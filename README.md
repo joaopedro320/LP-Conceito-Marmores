@@ -32,7 +32,7 @@ assets/img/thumbs/    Miniaturas da galeria (as fotos grandes abrem no lightbox)
 - [ ] **Domínio e canonical.** O briefing não informa domínio (o cliente não tem site). Usei `https://www.conceitomarmores.com.br/` como placeholder em canonical, Open Graph, JSON-LD, robots.txt e sitemap.xml. Trocar pelo domínio real (buscar e substituir `www.conceitomarmores.com.br`).
 - [ ] **GTM, Pixel e demais códigos.** Colar nos slots comentados `[QH4 SLOT n]` (ver TRACKING-QH4.md).
 - [ ] **Webhook do Google Apps Script.** Se for usar, preencher `webhook` em `assets/js/tracking.js`. Vazio = o formulário manda tudo direto pro WhatsApp.
-- [ ] **WhatsApp:** (67) 98111-2878 (do briefing). Confirmar com o cliente se é o número dos anúncios.
+- [ ] **WhatsApp:** (67) 99211-7332 (número dos anúncios, confirmado pelo cliente em 02/12/2026).
 - [ ] **Instagram da QH4 no rodapé:** coloquei `https://www.instagram.com/qh4growth/`. Confirmar o @ correto.
 - [ ] **Paleta:** o briefing diz "preta, branca e dourada, da logo", mas a logo enviada é marrom (#4C372E) e laranja (#F27218). Segui a logo. Se o cliente quiser dourado, ajustar as variáveis `--orange` e `--brown` no topo do `style.css`.
 - [ ] **Endereço físico:** o briefing não traz. Por isso não há mapa nem endereço no rodapé.

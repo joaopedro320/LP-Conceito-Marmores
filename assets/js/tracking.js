@@ -4,7 +4,7 @@
    ========================================================== */
 window.QH4_CONFIG = {
   /* WhatsApp do cliente (DDI + DDD + número, só dígitos) */
-  whatsapp: "5567981112878",
+  whatsapp: "5567992117332",
 
   /* Webhook do Google Apps Script (Web App publicado).
      - VAZIO: o formulário monta a mensagem completa com todos os campos e manda direto pro WhatsApp.
