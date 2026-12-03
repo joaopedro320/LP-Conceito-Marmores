@@ -26,7 +26,8 @@ Troque o domínio `www.conceitomarmores.com.br` (canonical, og:url, JSON-LD) pel
 
 ## Pendências antes de publicar
 
-- [ ] **Fotos de revestimento.** As fotos do Drive do Arthur (Rev 1 a 6: fachada, piscina com cascatas, piso da área da piscina, lavabo com parede em pedra, painel de TV em pedra, spa em pedra) não foram baixadas. A LP usa fotos de obra que já estavam na pasta do cliente. Trocar/adicionar em `assets/img` e nas seções "Ambientes" e "Projetos".
+- [x] **Fotos de revestimento.** 03/12/2026: 16 fotos novas da pasta "Revestimentos" do Drive (fachadas, piscinas, lavabos, escada, salas, área gourmet) entraram na faixa "Ambientes" e no topo da galeria "Projetos". Ficaram de fora: prints de tela, fotos de obra em andamento e repetidas.
+- [x] **Serviços na seção "Obra completa":** a pedido do cliente (03/12/2026), ficaram só Revestimentos, Gesso e Marmoraria. A resposta do FAQ "faz só revestimentos?" acompanha.
 - [ ] **Domínio real** no canonical, og:url e JSON-LD (hoje placeholder).
 - [ ] **GTM e Pixel** já instalados (mesmos da LP de marmoraria: GTM-W8C66KNV e Pixel 2286633802195475). Se o subdomínio tiver contêiner/pixel próprio, trocar nos slots 1, 3 e 5.
 - [ ] **Webhook do Apps Script** em `assets/js/tracking.js`. Vazio = formulário manda a mensagem completa direto pro WhatsApp.
